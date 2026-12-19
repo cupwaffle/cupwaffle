@@ -1,15 +1,15 @@
 <p> <p align="center">
-  <img src="https://64.media.tumblr.com/cab0b79b5af9468b83dc8565dd7d87f0/4739b0638e17d953-58/s100x200/d6a712f0a255726d139c981c6cf9405f0192a860.pnj" width="150" style="border-radius: 15px;">
-  <p align="center"> <img src="https://64.media.tumblr.com/2dd680ad92863ea51ebb54abe38eac39/969b2e3fe791788f-2f/s2048x3072/1a478846e410a72f3b5179117969efbc70d5c61f.pnj" width="630" style="border-radius: 15px;">
+  <img src="https://64.media.tumblr.com/bc8b4957d670b70335bd3ba25c1dd8f8/9c9d52e1efb3af26-97/s1280x1920/645146b4f9039499e910a3e368fd2b2ecd2cbb38.pnj" width="150" style="border-radius: 15px;">
+  <p align="center"> <img src="https://64.media.tumblr.com/910125b9574a6d6bb5937460b5abfcc2/bd9b35219d28b9a7-70/s2048x3072/9bfb0cf4812dbb78cdab3cc15b9b4fa63a088ee0.pnj" width="630" style="border-radius: 15px;">
 
-<p> <p align="center"> ▄︻デ══━一
+<img src="https://64.media.tumblr.com/fea288d7e916d99e12d76ad479a2bb19/5ea7147b889fdbb7-fe/s400x600/6955eca7058e855f5bed780c4f75a8a6bd546e7e.pnj" width="230" style="border-radius: 15px;">
+<p> <p align="center"> ✴︎
 
 <p align="center"> <i>aortic pressure valve </i>
 <p> <p align="center">
-  <img src="https://i.pinimg.com/736x/a9/2b/5c/a92b5cc7dba95723947ba8a4a4d3cd7f.jpg" width="190" style="border-radius: 15px;">
-
+  <img src="https://64.media.tumblr.com/4ddd8276ece829b9cd5b6d9378004dad/9c9d52e1efb3af26-2d/s1280x1920/3afbe4706097883b0b6ed2f1e2281ff4844b779e.pnj" width="190" style="border-radius: 15px;">
 <p align="center"> <b> hello im ethan
-<br> 17, he/him, sp6-infp </b>
+<br> 17, he/him, sp6 </b>
 <br> i have an amazing wonderful girlfriend ^_^
 <br>
 <br>
@@ -19,13 +19,17 @@
 
 <br>
 <br>
-<p align="center"> ⊰═══════════════════════════════════════════════════⊱
+<p align="center"> ✴︎
+    <br>
+<br>
+    <p align="center"> i really like;
+<p align="center"> dandys world, typology, the riddler (2022), my ocs
+    <p align="center"> ⊰═══════════════════════════════════════════════════⊱
 
 <br>
 <br>
 <p align="center"> <b> heres where you can find me; </b>
   <p align="center"> ➼ https://en.pronouns.page/@cupwaffle
-<p align="center"> ➼ https://ethanssocool.straw.page/
 <p align="center"> ➼ https://toyhou.se/cupwaffle
 <p align="center"> ➼ discord: cupwaffle
   
@@ -35,6 +39,7 @@
 <br>
 <br>
 
-<p align="center"> <img src="https://64.media.tumblr.com/2dd680ad92863ea51ebb54abe38eac39/969b2e3fe791788f-2f/s2048x3072/1a478846e410a72f3b5179117969efbc70d5c61f.pnj" width="630" style="border-radius: 15px;">
-  <div align="center">
+  <img src="https://64.media.tumblr.com/bc8b4957d670b70335bd3ba25c1dd8f8/9c9d52e1efb3af26-97/s1280x1920/645146b4f9039499e910a3e368fd2b2ecd2cbb38.pnj" width="150" style="border-radius: 15px;">
+  <br>
+<br>
 <img src=https://komarev.com/ghpvc/?username=cupwaffle&color=BBC3EE>

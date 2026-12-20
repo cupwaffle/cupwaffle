@@ -20,12 +20,12 @@ i have a wonderful girlfriend ^_^
 <img src="https://64.media.tumblr.com/fea288d7e916d99e12d76ad479a2bb19/5ea7147b889fdbb7-fe/s400x600/6955eca7058e855f5bed780c4f75a8a6bd546e7e.pnj" width="300">
 </p>
 
-i will have issues with tone/misunderstandings, lmk if youre upset with me straight up and we'll be ok!
+ocd & asd, i will have issues with understanding tone
 <br><br>
 im open to interactions! though i may be an awkward slug i apologize
-
+<br><br>
 <p style="margin:12px 0;">✴︎</p>
-
+<br><br>
 <b>i really like;</b><br>
 dandys world, typology, the riddler (2022), my ocs
 

@@ -26,7 +26,7 @@ ocd & asd, i will have issues with understanding tone
 <br><br>
 im open to interactions! though i may be an awkward slug i apologize
 <br><br>
-<img src="https://64.media.tumblr.com/6185847e6ca7d560fa149486767a7d98/e7011f91ce4c775a-6e/s250x400/2525530766298c7521983b7dc4f6188d0a682073.pnj" width="300">
+<img src="https://file.garden/ZsbUMhc35wTJJvwY/Untitled370_20261220010421.png" width="300">
 <br><br>
 <b>i really like;</b><br>
 dandys world, typology, the riddler (2022), my ocs

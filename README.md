@@ -11,7 +11,7 @@
 <i><sub>haha! see that? i win, i succeed!</sub></i>
 
 <p style="margin:8px 0 0;">
-<img src="https://64.media.tumblr.com/4ddd8276ece829b9cd5b6d9378004dad/9c9d52e1efb3af26-2d/s1280x1920/3afbe4706097883b0b6ed2f1e2281ff4844b779e.pnj" width="230">
+<img src="https://64.media.tumblr.com/4ddd8276ece829b9cd5b6d9378004dad/9c9d52e1efb3af26-2d/s1280x1920/3afbe4706097883b0b6ed2f1e2281ff4844b779e.pnj" width="270">
 </p>
 
 <b>hello im ethan</b><br>
@@ -26,7 +26,7 @@ ocd & asd, i will have issues with understanding tone
 <br><br>
 im open to interactions! though i may be an awkward slug i apologize
 <br><br>
-<img src="https://file.garden/ZsbUMhc35wTJJvwY/Untitled370_20261220010421.png" width="300">
+<img src="https://file.garden/ZsbUMhc35wTJJvwY/Untitled370_20261220010421.png" width="200">
 <br><br>
 <b>i really like;</b><br>
 dandys world, typology, the riddler (2022), my ocs
